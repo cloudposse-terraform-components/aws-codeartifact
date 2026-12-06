@@ -165,9 +165,9 @@ A package group pattern is validated by the API at apply time, not at plan time.
 
 | Name | Source | Version |
 | ---- | ------ | ------- |
-| <a name="module_codeartifact"></a> [codeartifact](#module\_codeartifact) | cloudposse/codeartifact/aws | 0.1.0 |
+| <a name="module_codeartifact"></a> [codeartifact](#module\_codeartifact) | cloudposse/codeartifact/aws | 0.1.1 |
 | <a name="module_iam_roles"></a> [iam\_roles](#module\_iam\_roles) | cloudposse/label/null | 0.25.0 |
-| <a name="module_package_groups"></a> [package\_groups](#module\_package\_groups) | cloudposse/codeartifact/aws//modules/package-groups | 0.1.0 |
+| <a name="module_package_groups"></a> [package\_groups](#module\_package\_groups) | cloudposse/codeartifact/aws//modules/package-groups | 0.1.1 |
 | <a name="module_this"></a> [this](#module\_this) | cloudposse/label/null | 0.25.0 |
 
 ## Resources
